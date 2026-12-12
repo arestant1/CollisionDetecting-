@@ -129,16 +129,16 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="GeometryObject.cpp" />
-    <ClCompile Include="glad.c" />
-    <ClCompile Include="main.cpp" />
-    <ClCompile Include="shader.cpp" />
+    <ClCompile Include="src\GeometryObject.cpp" />
+    <ClCompile Include="src\glad.c" />
+    <ClCompile Include="src\main.cpp" />
+    <ClCompile Include="src\shader.cpp" />
   </ItemGroup>
   <ItemGroup>
-    <ClInclude Include="GameObject.h" />
-    <ClInclude Include="GeometryObject.h" />
-    <ClInclude Include="MaterialObject.h" />
-    <ClInclude Include="shader.h" />
+    <ClInclude Include="src\GameObject.h" />
+    <ClInclude Include="src\GeometryObject.h" />
+    <ClInclude Include="src\MaterialObject.h" />
+    <ClInclude Include="src\shader.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="Resources\Objects\Shaders\f_rectangle.glsl" />

@@ -51,12 +51,6 @@ glm::vec3 vertices[] = {
 };
 
 
-/// ----------- 
-
-/// -----------
-
-
-
 int main(void)
 {
 	// выбираем версию openGL 
@@ -138,7 +132,7 @@ int main(void)
 
 		// MODEL
 		glm::mat4 model = glm::mat4(1.0f);
-		model = glm::rotate(model, glm::radians(float(50.f * glfwGetTime())), glm::vec3(0, 0, 0));
+		model = glm::rotate(model, glm::radians(float(50.f * glfwGetTime())), glm::vec3(1, 0, 0));
 
 
 		shaderRectAngle.use();

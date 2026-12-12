@@ -14,38 +14,9 @@
 
 struct CubeObj {
 
-	static std::vector <glm::vec3> vertices{
-		glm::vec3(-0.5f, -0.5f, -0.5f),
-		glm::vec3(-0.5f,  0.5f,	-0.5f),
-		glm::vec3(0.5f,  0.5f,	-0.5f),
-		glm::vec3(0.5f, -0.5f,	-0.5f),
+	static std::vector <glm::vec3> vertices;
 
-		glm::vec3(-0.5f, -0.5f, 0.5f),
-		glm::vec3(-0.5f,  0.5f,	0.5f),
-		glm::vec3(0.5f,  0.5f,	0.5f),
-		glm::vec3(0.5f, -0.5f,	0.5f)
-	};
-
-	static std::vector <glm::vec3>  indices{
-
-		glm::vec3(0, 1, 2),   
-		glm::vec3(0, 2, 3),
-
-		glm::vec3(4, 7, 6),   
-		glm::vec3(4, 6, 5),
-
-		glm::vec3(0, 4, 5),   
-		glm::vec3(0, 5, 1),
-
-		glm::vec3(3, 2, 6),   
-		glm::vec3(3, 6, 7),
-
-		glm::vec3(0, 3, 7),   
-		glm::vec3(0, 7, 4),
-
-		glm::vec3(1, 5, 6),   
-		glm::vec3(1, 6, 2)
-	};
+	static std::vector <glm::vec3>  indices;
 
 	static std::vector<glm::vec3> getVertices() {
 		return vertices;
