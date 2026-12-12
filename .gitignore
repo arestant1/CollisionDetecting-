@@ -15,6 +15,7 @@ x86/
 build/
 [Bb]in/
 [Oo]bj/
+glm/doc/
 
 
 # C++ compiled files
